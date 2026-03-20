@@ -47,7 +47,7 @@ Guided by this theory, we propose a novel fusion paradigm based on **cross-gener
 
 - OS: Linux (recommended)
 - GPU: NVIDIA GPU with CUDA support
-- - CUDA: = 12.6
+- CUDA: = 12.6
 - Python: = 3.11
 - PyTorch: = 2.3.1
 - Mamba: = 2.2.2
